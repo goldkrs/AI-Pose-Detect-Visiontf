@@ -1,0 +1,9 @@
+opencv-python
+pyaudio
+openai==0.28
+gtts
+pyttsx3
+numpy
+ultralytics
+torch
+transformers
